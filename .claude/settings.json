@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "noor-tv": {
+      "source": {
+        "source": "github",
+        "repo": "kdqhtani/noor-tv"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "noor-tv@noor-tv": true
+  }
+}
